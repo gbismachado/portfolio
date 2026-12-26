@@ -1,0 +1,63 @@
+{
+  "slug": "erp-modular",
+  "category": "concept",
+  "cover": { "img": "erp-modular/01.png", "alt": { "pt": "ERP modular — da produção ao atendimento", "en": "Modular ERP — from production to customer service" } },
+  "cardTitle": { "pt": "ERP modular", "en": "Modular ERP" },
+  "pageTitle": { "pt": "ERP modular — da produção ao atendimento", "en": "Modular ERP — from production to customer service" },
+  "title": { "pt": "ERP modular — da produção ao atendimento", "en": "Modular ERP — from production to customer service" },
+  "description": {
+    "pt": "Case de UX/UI: ERP com módulos de produção, compras, estoque, financeiro, vendas e ordens de serviço, na web e no app.",
+    "en": "UX/UI case study: an ERP with production, purchasing, inventory, finance, sales and service order modules, on web and mobile."
+  },
+  "context": {
+    "text": {
+      "pt": "Sistema de gestão empresarial dividido em módulos: produção, compras, estoque, financeiro, vendas e ordens de serviço (com aplicativo para técnicos de campo). Telas com dados de exemplo — alguns nomes de clientes e técnicos ainda não estavam anonimizados nas capturas originais, então borrei essas ocorrências abaixo.",
+      "en": "A business management system divided into modules: production, purchasing, inventory, finance, sales and service orders (with an app for field technicians). The screens use sample data. Some client and technician names were still visible in the original screenshots, so I blurred them below."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX/UI Designer", "en": "UX/UI Designer" },
+    "scope": { "pt": "Desenho de módulos, fluxos operacionais e dashboards", "en": "Design of modules, operational flows and dashboards" },
+    "tools": { "pt": "Figma", "en": "Figma" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [],
+  "solution": [
+    { "type": "gallery", "frame": "browser", "title": { "pt": "Produção & qualidade", "en": "Production & quality" }, "text": { "pt": "Ordem de produção por etapas, apontamento de matéria-prima e embalagem em tempo real, questionários de controle de qualidade com fluxos de exceção, e dashboard com desvios de produção por operador e turno.", "en": "Production orders divided into steps, real-time records of raw materials and packaging, quality control questionnaires with exception flows, and a dashboard with production deviations by operator and shift." }, "items": [
+      { "img": "01.png", "alt": { "pt": "Tela de ordem de produção na aba de etapas, com dados da etapa, tempo médio total e tabela de composição do produto", "en": "Production order screen on the steps tab, with step details, total average time and a table of product components" }, "caption": { "pt": "ordem de produção · etapas do processo", "en": "production order · process steps" } },
+      { "img": "02.png", "alt": { "pt": "Tela de apontamento de produção, com turno, quantidades prevista e entregue e tabelas de matéria-prima e embalagem", "en": "Production record screen, with shift, planned and delivered quantities, and tables for raw materials and packaging" }, "caption": { "pt": "apontamentos · matéria-prima e embalagem", "en": "production records · raw materials and packaging" } }
+    ] },
+    { "type": "gallery", "frame": "browser", "title": { "pt": "Compras, estoque & fiscal", "en": "Purchasing, inventory & tax" }, "text": { "pt": "Cotação de compras com comparação de fornecedores rodada a rodada, importação de Nota Fiscal Eletrônica (NF-e) e indicadores de estoque e vendas por produto.", "en": "Purchase price quotation that compares suppliers round by round, import of Brazilian electronic invoices (NF-e), and inventory and sales indicators for each product." }, "items": [
+      { "img": "03.png", "alt": { "pt": "Mapa de cotação de compras comparando preço, total e prazo de entrega de três fornecedores, com opções destacadas em verde", "en": "Purchase price quotation table comparing price, total and delivery date for three suppliers, with some options highlighted in green" }, "caption": { "pt": "cotação de compras · comparação entre fornecedores", "en": "purchase price quotation · supplier comparison" } },
+      { "img": "04.png", "alt": { "pt": "Indicadores de estoque de um produto, com estoque atual, média de consumo e gráfico de variação de estoque mínimo e máximo", "en": "Inventory indicators for a product, with current stock, average use and a chart of minimum and maximum stock over time" }, "caption": { "pt": "cadastro de produto · indicadores de estoque", "en": "product record · inventory indicators" } },
+      { "img": "05.png", "alt": { "pt": "Indicadores de vendas de um produto, com gráficos de produção e vendas, variação do preço de venda e variação do preço de compra", "en": "Sales indicators for a product, with charts for production and sales, changes in sales price and changes in purchase price" }, "caption": { "pt": "cadastro de produto · indicadores de vendas", "en": "product record · sales indicators" } }
+    ] },
+    { "type": "gallery", "frame": "browser", "title": { "pt": "Financeiro", "en": "Finance" }, "text": { "pt": "Lançamento de contas a pagar com parcelamento e histórico de pagamento, e operações de caixa para recebimento de títulos com controle de vencidos e créditos.", "en": "Accounts payable with installments and payment history, and cash operations to receive payments, with control of overdue amounts and credits." }, "items": [
+      { "img": "06.png", "alt": { "pt": "Lançamento de contas a pagar, com forma e condição de pagamento, valor, parcelas e tabela de lançamentos", "en": "Accounts payable screen, with payment method and terms, amount, installments and a table of entries" }, "caption": { "pt": "contas a pagar · forma e condição de pagamento", "en": "accounts payable · payment method and terms" } },
+      { "img": "07.png", "alt": { "pt": "Operações de caixa para receber título, com totais em aberto, em créditos, vencido e selecionado, e tabela de parcelas; nome do cliente borrado", "en": "Cash operations screen to receive a payment, with open, credit, overdue and selected totals, and a table of installments; the client name is blurred" }, "caption": { "pt": "operações de caixa · recebimento de título (nome de exemplo borrado)", "en": "cash operations · receiving a payment (sample name blurred)" } }
+    ] },
+    { "type": "gallery", "frame": "browser", "title": { "pt": "Vendas", "en": "Sales" }, "text": { "pt": "Definição de metas de vendas por produto, comparando volume e valor mês a mês com o histórico dos últimos anos.", "en": "Sales targets for each product, comparing monthly volume and value with previous years." }, "items": [
+      { "img": "08.png", "alt": { "pt": "Tela de meta de vendas mensal por produto, com campos para 2024 e histórico de quantidade e valor de 2021 a 2023", "en": "Monthly sales target screen for a product, with fields for 2024 and the quantity and value history from 2021 to 2023" }, "caption": { "pt": "meta de vendas · planos por produto e período", "en": "sales targets · plans by product and period" } }
+    ] },
+    { "type": "gallery", "frame": "browser", "title": { "pt": "Ordens de serviço · web", "en": "Service orders · web" }, "text": { "pt": "Dashboard com visão geral das ordens de serviço, agenda de técnicos por mês e abertura de novas solicitações com sugestão automática de técnico disponível.", "en": "Dashboard with an overview of service orders, a monthly schedule for technicians, and new requests with an automatic suggestion of an available technician." }, "items": [
+      { "img": "09.png", "alt": { "pt": "Agenda mensal de um técnico em formato de calendário, com atendimentos de consultoria por dia; nome do técnico borrado", "en": "Monthly calendar for a technician, with consulting visits by day; the technician name is blurred" }, "caption": { "pt": "agenda de técnicos · visão mensal (nome de exemplo borrado)", "en": "technician schedule · monthly view (sample name blurred)" } },
+      { "img": "10.png", "alt": { "pt": "Solicitação de ordem de serviço com cliente, tipo de serviço, seleção de período em calendário e sugestão de técnico; nomes borrados", "en": "Service order request with client, service type, date range calendar and suggested technician; names are blurred" }, "caption": { "pt": "solicitação de ordem de serviço · agendamento (nomes de exemplo borrados)", "en": "service order request · scheduling (sample names blurred)" } },
+      { "img": "11.png", "alt": { "pt": "Cadastro de perguntas de um questionário, com tipo de resposta, alternativas e indicação de fluxo de exceção", "en": "Screen to create questionnaire questions, with answer type, options and an exception flow setting" }, "caption": { "pt": "questionários · perguntas e fluxos de exceção", "en": "questionnaires · questions and exception flows" } }
+    ] },
+    { "type": "gallery", "frame": "phone", "title": { "pt": "Ordens de serviço · app", "en": "Service orders · app" }, "text": { "pt": "Versão mobile para técnicos de campo: agenda do dia e do mês, lista de atendimentos agendados, acompanhamento de solicitações e preenchimento de questionário de atendimento.", "en": "Mobile version for field technicians: daily and monthly schedule, list of booked visits, request tracking and a service questionnaire to fill in." }, "items": [
+      { "img": "12.png", "alt": { "pt": "Agenda do mês no aplicativo, com calendário, número de atendimentos por dia e lista de serviços", "en": "Monthly schedule in the app, with a calendar, number of visits per day and a list of services" }, "caption": { "pt": "app · agenda do mês", "en": "app · monthly schedule" } },
+      { "img": "13.png", "alt": { "pt": "Agenda do dia no aplicativo, com linha do tempo por hora e detalhes do atendimento", "en": "Daily schedule in the app, with an hourly timeline and visit details" }, "caption": { "pt": "app · agenda do dia", "en": "app · daily schedule" } },
+      { "img": "14.png", "alt": { "pt": "Lista de solicitações em aprovação no aplicativo, com filtros por status; nomes borrados", "en": "List of requests waiting for approval in the app, with status filters; names are blurred" }, "caption": { "pt": "app · acompanhamento de solicitações (nomes de exemplo borrados)", "en": "app · request tracking (sample names blurred)" } },
+      { "img": "15.png", "alt": { "pt": "Pergunta final de um questionário de atendimento no aplicativo, com campo de resposta e itens adicionados", "en": "Last question of a service questionnaire in the app, with an answer field and added items" }, "caption": { "pt": "app · questionário de atendimento", "en": "app · service questionnaire" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "6", "name": { "pt": "módulos", "en": "modules" }, "detail": { "pt": "Produção, compras, estoque, financeiro, vendas e ordens de serviço", "en": "Production, purchasing, inventory, finance, sales and service orders" } },
+    { "kind": "scope", "value": "2", "name": { "pt": "plataformas", "en": "platforms" }, "detail": { "pt": "Web e aplicativo para técnicos de campo", "en": "Web and an app for field technicians" } }
+  ],
+  "learnings": null
+}

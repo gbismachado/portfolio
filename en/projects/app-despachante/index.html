@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App for Vehicle Registration Agents — Gabrieli Machado</title>
+<meta name="description" content="UX/UI case study: an app for vehicle registration agents and car dealers to check vehicle data, from business model to screens.">
+<link rel="canonical" href="https://www.gabrielimachado.com/en/projects/app-despachante/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gabrielimachado.com/projetos/app-despachante/">
+<link rel="alternate" hreflang="en" href="https://www.gabrielimachado.com/en/projects/app-despachante/">
+<link rel="alternate" hreflang="x-default" href="https://www.gabrielimachado.com/projetos/app-despachante/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gabrieli Machado">
+<meta property="og:title" content="App for Vehicle Registration Agents — Gabrieli Machado">
+<meta property="og:description" content="UX/UI case study: an app for vehicle registration agents and car dealers to check vehicle data, from business model to screens.">
+<meta property="og:url" content="https://www.gabrielimachado.com/en/projects/app-despachante/">
+<meta property="og:image" content="https://www.gabrielimachado.com/assets/projetos/app-despachante/02.png">
+<meta property="og:image:alt" content="App for vehicle registration agents — vehicle search and history">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body data-close-label="Close">
+
+<div class="page-veil is-active" id="pageVeil" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/en/" data-transition>Gabrieli Machado<span class="dot-accent">.</span></a>
+    <div class="status-pill"><span class="pulse"></span>Dois Vizinhos, Brazil <span class="sr-only">local time:</span> <span class="clock" id="clock">--:--</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    <nav id="siteNav">
+      <a href="/en/#about" data-transition>about</a>
+      <a href="/en/#projects" data-transition>projects</a>
+      <a href="/en/#skills" data-transition>skills</a>
+      <a href="/en/#contact" data-transition>contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language"><a href="/projetos/app-despachante/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" aria-label="Português" data-transition>PT</a><span aria-hidden="true">|</span><span aria-current="true">EN</span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
+</header>
+
+<div class="lang-hint" id="langHint" lang="pt-BR" hidden>
+  <span>Esta página também está em português.</span>
+  <a href="/projetos/app-despachante/" hreflang="pt-BR" data-lang="pt">Ver em português</a>
+  <button type="button" aria-label="Fechar">&times;</button>
+</div>
+
+<main class="case-page">
+  <div class="wrap">
+      <article class="case">
+        <a class="back-link" href="/en/#projects" data-transition>&larr; back to projects</a>
+        <h1 class="reveal">App for vehicle registration agents (&quot;despachantes&quot;) — vehicle search and history</h1>
+
+        <section class="case-section" aria-labelledby="context">
+        <h2 class="case-section-title reveal" id="context">Context</h2>
+        <p class="desc reveal">An app for vehicle registration agents and used car dealers. They can check vehicle data and history directly in official Brazilian government databases (SERPRO/Denatran), and get a certificate in a few seconds. Before designing the screens, I structured the full business model: problem, solution, value proposition, customer segments, channels, costs and revenue sources.</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="role">
+        <h2 class="case-section-title reveal" id="role">My role</h2>
+        <div class="spec-list reveal">
+          <div>Role: <span>UX/UI Designer</span></div>
+          <div>Scope: <span>Business Model Canvas and app screen flow</span></div>
+          <div>Tools: <span>Figma · Miro</span></div>
+        </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="process">
+        <h2 class="case-section-title reveal" id="process">Process</h2>
+        <h3 class="gallery-heading reveal">Business Model Canvas</h3>
+        <div class="canvas-feature reveal" data-lightbox>
+          <div class="canvas-feature-label">business model canvas · miro</div>
+          <img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/01.png" width="2586" height="1283" alt="Business Model Canvas for the vehicle registration agent app, with problem, solution, unique value proposition, customer segments, channels, cost structure and revenue sources">
+        </div>
+        <p class="canvas-hint reveal">click to enlarge</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="solution">
+        <h2 class="case-section-title reveal" id="solution">Solution</h2>
+        <p class="screens-note reveal">The screens below are in Portuguese, the original language of the project.</p>
+        <p class="desc reveal">The canvas defined the target users (vehicle registration agents and car dealers) and the value proposition (vehicle history and certificate in a few seconds). These two points guided the flow below: from the splash screen to adding credit (card, Pix instant payment or bank slip) and checking identity with a photo of a document.</p>
+        <h3 class="gallery-heading reveal">App flow</h3>
+        <div class="gallery-grid gallery-grid--phone">
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/02.png" alt="App splash screen, with a car and magnifying glass logo on a burgundy background"></div>
+            </div>
+            <div class="gallery-caption">01 · splash</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/03.png" alt="Screen to add credit with Pix, with a copy-and-paste code"></div>
+            </div>
+            <div class="gallery-caption">02 · credit · pix</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/04.png" alt="Form to add a new credit card"></div>
+            </div>
+            <div class="gallery-caption">03 · new card · form</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/05.png" alt="Confirmation of the Mastercard details before saving"></div>
+            </div>
+            <div class="gallery-caption">04 · new card · confirmation</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/06.png" alt="Screen to add credit with a saved card ready to use"></div>
+            </div>
+            <div class="gallery-caption">05 · credit · saved card</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/07.png" alt="Instructions for taking a photo of the driver's license to check identity"></div>
+            </div>
+            <div class="gallery-caption">06 · verification · instructions</div>
+          </div>
+          <div class="mockup-phone reveal">
+            <div class="device" data-lightbox>
+              <div class="screen" style="aspect-ratio:428/926;"><div class="notch"></div><img loading="lazy" decoding="async" src="/assets/projetos/app-despachante/08.png" alt="Taking the document photo with the phone camera"></div>
+            </div>
+            <div class="gallery-caption">07 · verification · camera</div>
+          </div>
+        </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="scope">
+        <h2 class="case-section-title reveal" id="scope">Project scope</h2>
+        <ul class="metric-grid reveal">
+          <li class="metric-card metric-card--scope">
+            <p class="metric-tags"><span>Scope</span></p>
+            <p class="metric-value">7</p>
+            <h3 class="metric-name">screens shown</h3>
+            <p class="metric-detail">From the splash screen to identity verification</p>
+          </li>
+        </ul>
+        </section>
+      </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Gabrieli Machado · UX/UI Designer</span>
+    <span>Dois Vizinhos, Brazil</span>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

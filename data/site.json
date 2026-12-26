@@ -1,0 +1,151 @@
+{
+  "baseUrl": "https://www.gabrielimachado.com",
+  "email": "gbismachado@gmail.com",
+  "phone": "+55 (46) 99974-1652",
+  "whatsapp": "https://wa.me/5546999741652",
+  "caseOrder": [
+    "metaverso-codengage",
+    "gestao-demandas-documentos",
+    "conexao-pesquisa-setor-publico",
+    "erp-modular",
+    "app-de-treinos",
+    "app-despachante",
+    "social-media-kepha"
+  ],
+  "anchors": {
+    "about": { "pt": "sobre", "en": "about" },
+    "projects": { "pt": "projetos", "en": "projects" },
+    "skills": { "pt": "competencias", "en": "skills" },
+    "contact": { "pt": "contato", "en": "contact" }
+  },
+  "ui": {
+    "location": { "pt": "Dois Vizinhos, PR", "en": "Dois Vizinhos, Brazil" },
+    "localTime": { "pt": "horário local", "en": "local time" },
+    "openMenu": { "pt": "Abrir menu", "en": "Open menu" },
+    "close": { "pt": "Fechar", "en": "Close" },
+    "language": { "pt": "Idioma", "en": "Language" },
+    "langHint": { "pt": "Esta página também está em português.", "en": "This page is also available in English." },
+    "langHintLink": { "pt": "Ver em português", "en": "View in English" },
+    "backToProjects": { "pt": "voltar aos projetos", "en": "back to projects" },
+    "viewCase": { "pt": "Ver case", "en": "View case" },
+    "slide": { "pt": "slide", "en": "slide" },
+    "slides": { "pt": "slides", "en": "slides" },
+    "of": { "pt": "de", "en": "of" },
+    "footer": { "pt": "Gabrieli Machado · UX/UI Designer", "en": "Gabrieli Machado · UX/UI Designer" }
+  },
+  "nav": {
+    "about": { "pt": "sobre", "en": "about" },
+    "projects": { "pt": "projetos", "en": "projects" },
+    "skills": { "pt": "competências", "en": "skills" },
+    "contact": { "pt": "contato", "en": "contact" }
+  },
+  "home": {
+    "title": { "pt": "Gabrieli Machado — UX/UI Designer", "en": "Gabrieli Machado — UX/UI Designer" },
+    "description": {
+      "pt": "Portfólio de Gabrieli Machado, UX/UI Designer: interfaces para sistemas ERP, aplicativos mobile e plataformas Android TV.",
+      "en": "Portfolio of Gabrieli Machado, UX/UI Designer: interfaces for ERP systems, mobile apps and Android TV platforms."
+    },
+    "eyebrow": { "pt": "Portfólio · UX/UI Design", "en": "Portfolio · UX/UI Design" },
+    "role": { "pt": "UX/UI Designer especializada em usabilidade e experiência do usuário", "en": "UX/UI Designer specialized in usability and user experience" },
+    "credibility": [ { "pt": "{n} projetos", "en": "{n} projects" }, { "pt": "Discovery ao Handoff", "en": "From Discovery to Handoff" } ],
+    "lede": {
+      "pt": "Atuo no desenvolvimento de interfaces para sistemas ERP, aplicações mobile e plataformas Android TV, sempre com foco em usabilidade, acessibilidade e na criação de experiências que atendam às reais necessidades do usuário.",
+      "en": "I design interfaces for ERP systems, mobile apps and Android TV platforms. I always focus on usability, accessibility and experiences that meet real user needs."
+    },
+    "emailButton": { "pt": "Enviar email", "en": "Send an email" },
+    "whatsappButton": { "pt": "WhatsApp", "en": "WhatsApp" },
+    "scroll": { "pt": "scroll", "en": "scroll" },
+    "scrollLabel": { "pt": "Rolar até a seção Sobre", "en": "Scroll to the About section" },
+    "about": {
+      "eyebrow": { "pt": "Sobre", "en": "About" },
+      "statement": {
+        "pt": "Sou uma designer apaixonada pela área de UX/UI, que coloca a experiência do usuário sempre em primeiro lugar sem deixar de lado a criatividade e a beleza visual — em busca de fornecer sempre uma experiência incrível de usabilidade.",
+        "en": "I am a designer with a passion for UX/UI. I always put the user experience first, without forgetting creativity and visual beauty. My goal is to make every product a pleasure to use."
+      },
+      "quote": { "pt": "Cada interface deve ser pensada para quem realmente vai utilizá-la.", "en": "Every interface should be designed for the people who will really use it." },
+      "info": [
+        { "label": { "pt": "Baseada em", "en": "Based in" }, "value": { "pt": "Dois Vizinhos, PR", "en": "Dois Vizinhos, Paraná, Brazil" } },
+        { "label": { "pt": "Foco", "en": "Focus" }, "value": { "pt": "Produtos web, mobile e sistemas internos", "en": "Web and mobile products, and internal systems" } },
+        { "label": { "pt": "Stack de design", "en": "Design stack" }, "value": { "pt": "Figma · Adobe XD · FlutterFlow", "en": "Figma · Adobe XD · FlutterFlow" } },
+        { "label": { "pt": "Formação", "en": "Education" }, "value": { "pt": "Engenharia de Software · UTFPR", "en": "Software Engineering · UTFPR" } }
+      ]
+    },
+    "projects": {
+      "heading": { "pt": "Projetos", "en": "Projects" },
+      "note": {
+        "pt": "Telas e fluxos anonimizados por confidencialidade — nomes de clientes e dados reais foram substituídos por versões genéricas.",
+        "en": "Screens and flows are anonymized for confidentiality. Client names and real data were replaced with generic versions."
+      }
+    },
+    "skills": {
+      "heading": { "pt": "Competências", "en": "Skills" },
+      "items": [
+        { "pt": "Product Design", "en": "Product Design" },
+        { "pt": "UX Design", "en": "UX Design" },
+        { "pt": "UI Design", "en": "UI Design" },
+        { "pt": "UX Discovery", "en": "UX Discovery" },
+        { "pt": "Design Thinking", "en": "Design Thinking" },
+        { "pt": "User Flows", "en": "User Flows" },
+        { "pt": "Arquitetura da Informação", "en": "Information Architecture" },
+        { "pt": "Wireframes", "en": "Wireframes" },
+        { "pt": "Prototipação", "en": "Prototyping" },
+        { "pt": "Design System", "en": "Design System" },
+        { "pt": "Design de Interfaces", "en": "Interface Design" },
+        { "pt": "Sistemas Web", "en": "Web Systems" },
+        { "pt": "Aplicativos Mobile", "en": "Mobile Apps" },
+        { "pt": "ERP", "en": "ERP" },
+        { "pt": "Inteligência Artificial aplicada ao Design", "en": "AI applied to Design" },
+        { "pt": "Testes de Usabilidade", "en": "Usability Testing" },
+        { "pt": "Handoff para Desenvolvimento", "en": "Developer Handoff" },
+        { "pt": "Documentação Funcional", "en": "Functional Documentation" },
+        { "pt": "Levantamento de Requisitos", "en": "Requirements Gathering" },
+        { "pt": "Regras de Negócio", "en": "Business Rules" },
+        { "pt": "Mapeamento da Jornada do Usuário", "en": "User Journey Mapping" },
+        { "pt": "Stakeholder Management", "en": "Stakeholder Management" },
+        { "pt": "Design Centrado no Usuário", "en": "User-Centered Design" },
+        { "pt": "Melhoria Contínua", "en": "Continuous Improvement" },
+        { "pt": "Resolução de Problemas", "en": "Problem Solving" }
+      ]
+    },
+    "contact": {
+      "eyebrow": { "pt": "Contato", "en": "Contact" },
+      "heading": [ { "pt": "Vamos", "en": "Let's" }, { "pt": "conversar!", "en": "talk!" } ],
+      "text": { "pt": "Aberta a novos projetos e conversas sobre UX/UI.", "en": "Open to new projects and conversations about UX/UI." },
+      "button": { "pt": "Fale comigo →", "en": "Contact me →" },
+      "emailLabel": { "pt": "Email", "en": "Email" },
+      "phoneLabel": { "pt": "Telefone", "en": "Phone" }
+    }
+  },
+  "case": {
+    "role": { "pt": "Papel", "en": "Role" },
+    "scope": { "pt": "Escopo", "en": "Scope" },
+    "tools": { "pt": "Ferramentas", "en": "Tools" },
+    "team": { "pt": "Time", "en": "Team" },
+    "duration": { "pt": "Duração", "en": "Duration" },
+    "screensNote": { "pt": null, "en": "The screens below are in Portuguese, the original language of the project." },
+    "sections": {
+      "context": { "pt": "Contexto", "en": "Context" },
+      "contextProblem": { "pt": "Contexto e problema", "en": "Context and problem" },
+      "role": { "pt": "Meu papel", "en": "My role" },
+      "roleFull": { "pt": "Meu papel, time e duração", "en": "My role, team and duration" },
+      "baseline": { "pt": "Ponto de partida", "en": "Starting point" },
+      "process": { "pt": "Processo", "en": "Process" },
+      "solution": { "pt": "Solução", "en": "Solution" },
+      "results": { "pt": "Resultados", "en": "Results" },
+      "scope": { "pt": "Escopo do projeto", "en": "Project scope" },
+      "learnings": { "pt": "Aprendizados e próximos passos", "en": "Learnings and next steps" }
+    },
+    "metric": {
+      "impact": { "pt": "Impacto", "en": "Impact" },
+      "scope": { "pt": "Escopo", "en": "Scope" },
+      "estimate": { "pt": "Estimativa", "en": "Estimate" },
+      "qualitative": { "pt": "Observação qualitativa", "en": "Qualitative observation" },
+      "before": { "pt": "Antes", "en": "Before" },
+      "after": { "pt": "Depois", "en": "After" },
+      "change": { "pt": "Variação", "en": "Change" },
+      "method": { "pt": "Método", "en": "Method" },
+      "period": { "pt": "Período", "en": "Period" },
+      "relative": { "pt": "Valores relativos, por confidencialidade.", "en": "Relative values, for confidentiality." }
+    }
+  }
+}

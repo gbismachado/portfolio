@@ -1,11 +1,8 @@
 function tickClock(){
   var el = document.getElementById('clock');
   if(!el) return;
-  var d = new Date();
-  var h = d.getHours(), m = d.getMinutes();
-  var ampm = h >= 12 ? 'PM' : 'AM';
-  h = h % 12; if(h === 0) h = 12;
-  el.textContent = h + ':' + String(m).padStart(2,'0') + ' ' + ampm;
+  // hora de Dois Vizinhos, não a de quem visita
+  el.textContent = new Date().toLocaleTimeString('en-US', {timeZone:'America/Sao_Paulo', hour:'numeric', minute:'2-digit'});
 }
 tickClock();
 setInterval(tickClock, 1000);
@@ -33,6 +30,28 @@ setInterval(tickClock, 1000);
   });
 })();
 
+// idioma: guarda a escolha e, se a página aberta estiver em outro idioma,
+// mostra um aviso com o link equivalente (nunca redireciona sozinho)
+(function(){
+  var KEY = 'lang';
+  var current = document.documentElement.lang.slice(0,2);
+  function save(lang){ try{ localStorage.setItem(KEY, lang); }catch(e){} }
+  function saved(){ try{ return localStorage.getItem(KEY); }catch(e){ return null; } }
+
+  document.querySelectorAll('a[data-lang]').forEach(function(link){
+    link.addEventListener('click', function(){ save(link.getAttribute('data-lang')); });
+  });
+
+  var hint = document.getElementById('langHint');
+  var preferred = saved();
+  if(!hint || !preferred || preferred === current) return;
+  hint.hidden = false;
+  hint.querySelector('button').addEventListener('click', function(){
+    save(current);
+    hint.hidden = true;
+  });
+})();
+
 // page-load / page-exit fade transition (works across real page navigations)
 (function(){
   var veil = document.getElementById('pageVeil');
@@ -48,6 +67,11 @@ setInterval(tickClock, 1000);
       requestAnimationFrame(function(){ veil.classList.remove('is-active'); });
     });
   }
+
+  // ao voltar pelo botão do navegador, a página pode vir do cache ainda coberta
+  window.addEventListener('pageshow', function(e){
+    if(e.persisted) veil.classList.remove('is-active');
+  });
 
   document.querySelectorAll('a[data-transition]').forEach(function(link){
     link.addEventListener('click', function(e){
@@ -65,7 +89,7 @@ setInterval(tickClock, 1000);
 (function(){
   var lightbox = document.createElement('div');
   lightbox.className = 'lightbox';
-  lightbox.innerHTML = '<button class="lightbox-close" aria-label="Fechar">&times;</button><img alt="">';
+  lightbox.innerHTML = '<button class="lightbox-close" aria-label="' + (document.body.getAttribute('data-close-label') || 'Fechar') + '">&times;</button><img alt="">';
   document.body.appendChild(lightbox);
   var lbImg = lightbox.querySelector('img');
 

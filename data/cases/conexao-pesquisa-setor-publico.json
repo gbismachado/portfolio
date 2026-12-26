@@ -1,0 +1,58 @@
+{
+  "slug": "conexao-pesquisa-setor-publico",
+  "category": "concept",
+  "cover": { "img": "home/03.jpg", "alt": { "pt": "Plataforma de conexão entre pesquisa e setor público", "en": "Platform connecting research and the public sector" } },
+  "cardTitle": { "pt": "Plataforma de conexão · pesquisa & setor público", "en": "Connection platform · research & public sector" },
+  "pageTitle": { "pt": "Estruturação de plataforma de conexão entre pesquisa e setor público", "en": "Structuring a platform to connect research and the public sector" },
+  "title": { "pt": "Estruturação de plataforma de conexão entre pesquisa e setor público", "en": "Structuring a platform to connect research and the public sector" },
+  "description": {
+    "pt": "Case de UX: personas, permissões, navegação e user stories de uma plataforma que conecta pesquisadores e gestores públicos.",
+    "en": "UX case study: personas, permissions, navigation and user stories for a platform that connects researchers and public managers."
+  },
+  "context": {
+    "text": {
+      "pt": "Antes de partir para telas, mapeei quem usaria o sistema e como as regras de acesso deveriam funcionar: personas, fluxo de autenticação e permissões por perfil, fluxo de navegação principal e user stories no formato ágil — cobrindo cadastro, demandas, soluções, conexões entre pesquisadores e gestores, especialistas, hubs de inovação e relatórios.",
+      "en": "Before designing screens, I mapped who would use the system and how the access rules should work. This included personas, the login flow, permissions for each profile, the main navigation flow and agile user stories. They cover sign-up, requests, solutions, connections between researchers and public managers, specialists, innovation hubs and reports."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX Designer · pesquisa & discovery", "en": "UX Designer · research & discovery" },
+    "scope": { "pt": "Personas, fluxos de permissão e user stories", "en": "Personas, permission flows and user stories" },
+    "tools": null,
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [
+    { "type": "steps", "items": [
+      { "label": { "pt": "01 — PERSONAS", "en": "01 — PERSONAS" }, "title": { "pt": "Quem usa o sistema", "en": "Who uses the system" }, "text": { "pt": "Mapeamento de 5 perfis, com objetivos e frustrações de cada um.", "en": "Mapped 5 profiles, with the goals and frustrations of each one." } },
+      { "label": { "pt": "02 — PERMISSÕES", "en": "02 — PERMISSIONS" }, "title": { "pt": "Fluxo de autenticação", "en": "Login flow" }, "text": { "pt": "Regras de acesso entre usuário padrão e administrador.", "en": "Access rules for standard users and administrators." } },
+      { "label": { "pt": "03 — NAVEGAÇÃO", "en": "03 — NAVIGATION" }, "title": { "pt": "Estrutura de menus", "en": "Menu structure" }, "text": { "pt": "Organização das funcionalidades por perfil de acesso.", "en": "Organized the features by access profile." } },
+      { "label": { "pt": "04 — USER STORIES", "en": "04 — USER STORIES" }, "title": { "pt": "Formato ágil", "en": "Agile format" }, "text": { "pt": "Histórias organizadas por área: demandas, soluções, conexões, especialistas, hubs e relatórios.", "en": "Stories organized by area: requests, solutions, connections, specialists, hubs and reports." } }
+    ] },
+    { "type": "gallery", "frame": "diagram", "heading": { "pt": "Discovery & planejamento", "en": "Discovery & planning" }, "items": [
+      { "img": "01.jpg", "alt": { "pt": "Personas do Sistema, com 5 perfis: Dra. Ana Paula (pesquisadora universitária), Carlos Silva (gestor público municipal), Marina Costa (empresária de startup), Prof. Roberto Mendes (coordenador de hub) e Luciana Oliveira (administradora do sistema), cada um com idade, instituição, objetivo, frustração e funcionalidades principais", "en": "System personas with 5 profiles: Dr. Ana Paula (university researcher), Carlos Silva (city public manager), Marina Costa (startup owner), Prof. Roberto Mendes (hub coordinator) and Luciana Oliveira (system administrator). Each one has age, institution, goal, frustration and main features" }, "caption": { "pt": "personas · objetivos & frustrações por perfil", "en": "personas · goals & frustrations by profile" } },
+      { "img": "02.jpg", "alt": { "pt": "Fluxo de autenticação e perfis de usuário, comparando o caminho de cadastro e aprovação do usuário padrão com o login direto do administrador, além de tabela resumo de permissões por funcionalidade", "en": "Login flow and user profiles. It compares the sign-up and approval path of a standard user with the direct login of an administrator, and includes a table of permissions by feature" }, "caption": { "pt": "fluxo de autenticação · permissões por perfil", "en": "login flow · permissions by profile" } },
+      { "img": "03.jpg", "alt": { "pt": "Fluxo principal de navegação do sistema após autenticação, mostrando o menu completo disponível para usuário padrão e para administrador", "en": "Main navigation flow after login, showing the full menu for standard users and for administrators" }, "caption": { "pt": "fluxo de navegação · menus por perfil", "en": "navigation flow · menus by profile" } },
+      { "img": "04.jpg", "alt": { "pt": "User stories em formato ágil organizadas por categoria: cadastro e autenticação, demandas, soluções, conexões entre pesquisadores e gestores, especialistas, hubs de inovação e relatórios", "en": "Agile user stories organized by category: sign-up and login, requests, solutions, connections between researchers and public managers, specialists, innovation hubs and reports" }, "caption": { "pt": "user stories · formato ágil, por categoria", "en": "user stories · agile format, by category" } }
+    ] }
+  ],
+  "solution": [
+    { "type": "text", "text": { "pt": "Depois da etapa de discovery acima, o fluxo virou interface: um painel com mapa de demandas ativas, notificações, gestão de usuários e de profissionais parceiros. Os dados exibidos abaixo são de ambiente de teste — mesmo assim, borrei nome, CPF, telefone e e-mail das tabelas por precaução.", "en": "After the discovery phase above, the flow became an interface: a dashboard with a map of active requests, notifications, and management of users and partner professionals. The data below comes from a test environment. Even so, I blurred names, ID numbers (CPF), phone numbers and emails in the tables, to be safe." } },
+    { "type": "gallery", "frame": "browser", "heading": { "pt": "Sistema · painel implementado", "en": "System · implemented dashboard" }, "items": [
+      { "img": "05.png", "alt": { "pt": "Mapa-múndi com as demandas ativas, legenda de status das demandas e painel de estatísticas regionais", "en": "World map with active requests, a request status legend and a regional statistics panel" }, "caption": { "pt": "mapa · visão geral de demandas ativas", "en": "map · overview of active requests" } },
+      { "img": "06.png", "alt": { "pt": "Mapa aproximado no estado do Paraná, com marcadores das demandas e totais por cidade", "en": "Map zoomed in on the state of Paraná, with request markers and totals by city" }, "caption": { "pt": "mapa · detalhamento por estado e cidade", "en": "map · details by state and city" } },
+      { "img": "07.png", "alt": { "pt": "Mapa do Paraná com um marcador selecionado, mostrando o nome do projeto e a cidade", "en": "Map of Paraná with one marker selected, showing the project name and city" }, "caption": { "pt": "mapa · detalhe de projeto por localização", "en": "map · project details by location" } },
+      { "img": "08.png", "alt": { "pt": "Central de notificações com busca, filtro e lista de avisos com data, hora e categoria", "en": "Notification center with search, filter and a list of alerts with date, time and category" }, "caption": { "pt": "notificações · central de avisos", "en": "notifications · alert center" } },
+      { "img": "09.png", "alt": { "pt": "Tela de gestão de usuários com totais por perfil e tabela com tipo, organização, localização e status; nomes e e-mails borrados", "en": "User management screen with totals by profile and a table with type, organization, location and status; names and emails are blurred" }, "caption": { "pt": "gestão de usuários · perfis e permissões (dados de exemplo, colunas sensíveis borradas)", "en": "user management · profiles and permissions (sample data, sensitive columns blurred)" } },
+      { "img": "10.png", "alt": { "pt": "Tela de gerenciamento de profissionais com totais de parceiros e tabela com tipo de vínculo, localização e status; nomes, documentos e contatos borrados", "en": "Professional management screen with partner totals and a table with type of contract, location and status; names, ID numbers and contacts are blurred" }, "caption": { "pt": "gerenciamento de profissionais · parceiros e prestadores (dados de exemplo, colunas sensíveis borradas)", "en": "professional management · partners and service providers (sample data, sensitive columns blurred)" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "5", "name": { "pt": "personas mapeadas", "en": "personas mapped" }, "detail": { "pt": "Com objetivos e frustrações de cada perfil", "en": "With the goals and frustrations of each profile" } },
+    { "kind": "scope", "value": "21", "name": { "pt": "user stories escritas", "en": "user stories written" }, "detail": { "pt": "Organizadas em 7 áreas do sistema", "en": "Organized in 7 areas of the system" } }
+  ],
+  "learnings": null
+}

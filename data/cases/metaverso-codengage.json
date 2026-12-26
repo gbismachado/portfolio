@@ -1,0 +1,43 @@
+{
+  "slug": "metaverso-codengage",
+  "category": "live",
+  "cover": { "img": "metaverso-codengage/01.jpg", "alt": { "pt": "Metaverso Codengage — sistema de gamificação interna", "en": "Metaverso Codengage — internal gamification system" } },
+  "cardTitle": { "pt": "Metaverso Codengage", "en": "Metaverso Codengage" },
+  "pageTitle": { "pt": "Metaverso Codengage", "en": "Metaverso Codengage" },
+  "title": { "pt": "Metaverso Codengage", "en": "Metaverso Codengage" },
+  "description": {
+    "pt": "Case de UX/UI: plataforma interna de gamificação da Codengage, com ranking, moedas, vidas e loja de recompensas.",
+    "en": "UX/UI case study: Codengage's internal gamification platform, with a ranking, coins, lives and a rewards store."
+  },
+  "context": {
+    "text": {
+      "pt": "Plataforma interna de acesso restrito aos colaboradores da Codengage, criada para pontuar e engajar o time nas atividades da empresa. Cada participação gera moedas e vidas, que sobem o colaborador no ranking global e liberam recompensas na lojinha interna.",
+      "en": "An internal platform, only for Codengage employees. It gives points to the team and keeps people engaged in company activities. Each time employees take part, they earn coins and lives. These move them up the global ranking and unlock rewards in the internal store."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX/UI Designer · fluxo completo", "en": "UX/UI Designer · end-to-end" },
+    "scope": { "pt": "Pesquisa, estrutura de informação e UI", "en": "Research, information structure and UI" },
+    "tools": { "pt": "Figma", "en": "Figma" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [
+    { "type": "steps", "items": [
+      { "label": { "pt": "01 — PESQUISA", "en": "01 — RESEARCH" }, "title": { "pt": "Estrutura de informação", "en": "Information structure" }, "text": { "pt": "Definição de como pontuação, moedas e vidas se conectam entre si dentro do sistema.", "en": "Defined how points, coins and lives connect to each other in the system." } },
+      { "label": { "pt": "02 — FLUXOS", "en": "02 — FLOWS" }, "title": { "pt": "Ranking & recompensas", "en": "Ranking & rewards" }, "text": { "pt": "Desenho dos fluxos de ranking global, perfil do usuário e lojinha de recompensas.", "en": "Designed the flows for the global ranking, user profile and rewards store." } },
+      { "label": { "pt": "03 — UI FINAL", "en": "03 — FINAL UI" }, "title": { "pt": "Mundo temático", "en": "Themed world" }, "text": { "pt": "Interface completa no Figma, incluindo o mundo de integração de novos membros.", "en": "Full interface in Figma, including the onboarding world for new members." } }
+    ] }
+  ],
+  "solution": [
+    { "type": "thumb", "img": "01.jpg", "alt": { "pt": "Sistema de gamificação interna da Codengage, com ranking, moedas, loja de recompensas e perfil do usuário, exibido em mockups de MacBook", "en": "Codengage's internal gamification system, with ranking, coins, rewards store and user profile, shown in MacBook mockups" } },
+    { "type": "demo", "img": "02.gif", "label": { "pt": "demo em gif", "en": "gif demo" }, "caption": { "pt": "login → dashboard · loop", "en": "login → dashboard · loop" }, "alt": { "pt": "Demonstração animada da navegação pela plataforma Metaverso Codengage", "en": "Animated demo of navigation in the Metaverso Codengage platform" } }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "3", "name": { "pt": "fluxos desenhados", "en": "flows designed" }, "detail": { "pt": "Ranking global, perfil do usuário e lojinha de recompensas", "en": "Global ranking, user profile and rewards store" } }
+  ],
+  "learnings": null
+}

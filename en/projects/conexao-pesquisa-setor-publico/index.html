@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Structuring a platform to connect research and the public sector — Gabrieli Machado</title>
+<meta name="description" content="UX case study: personas, permissions, navigation and user stories for a platform that connects researchers and public managers.">
+<link rel="canonical" href="https://www.gabrielimachado.com/en/projects/conexao-pesquisa-setor-publico/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.gabrielimachado.com/projetos/conexao-pesquisa-setor-publico/">
+<link rel="alternate" hreflang="en" href="https://www.gabrielimachado.com/en/projects/conexao-pesquisa-setor-publico/">
+<link rel="alternate" hreflang="x-default" href="https://www.gabrielimachado.com/projetos/conexao-pesquisa-setor-publico/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gabrieli Machado">
+<meta property="og:title" content="Structuring a platform to connect research and the public sector — Gabrieli Machado">
+<meta property="og:description" content="UX case study: personas, permissions, navigation and user stories for a platform that connects researchers and public managers.">
+<meta property="og:url" content="https://www.gabrielimachado.com/en/projects/conexao-pesquisa-setor-publico/">
+<meta property="og:image" content="https://www.gabrielimachado.com/assets/projetos/home/03.jpg">
+<meta property="og:image:alt" content="Platform connecting research and the public sector">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body data-close-label="Close">
+
+<div class="page-veil is-active" id="pageVeil" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/en/" data-transition>Gabrieli Machado<span class="dot-accent">.</span></a>
+    <div class="status-pill"><span class="pulse"></span>Dois Vizinhos, Brazil <span class="sr-only">local time:</span> <span class="clock" id="clock">--:--</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    <nav id="siteNav">
+      <a href="/en/#about" data-transition>about</a>
+      <a href="/en/#projects" data-transition>projects</a>
+      <a href="/en/#skills" data-transition>skills</a>
+      <a href="/en/#contact" data-transition>contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language"><a href="/projetos/conexao-pesquisa-setor-publico/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" aria-label="Português" data-transition>PT</a><span aria-hidden="true">|</span><span aria-current="true">EN</span></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
+</header>
+
+<div class="lang-hint" id="langHint" lang="pt-BR" hidden>
+  <span>Esta página também está em português.</span>
+  <a href="/projetos/conexao-pesquisa-setor-publico/" hreflang="pt-BR" data-lang="pt">Ver em português</a>
+  <button type="button" aria-label="Fechar">&times;</button>
+</div>
+
+<main class="case-page">
+  <div class="wrap">
+      <article class="case">
+        <a class="back-link" href="/en/#projects" data-transition>&larr; back to projects</a>
+        <h1 class="reveal">Structuring a platform to connect research and the public sector</h1>
+
+        <section class="case-section" aria-labelledby="context">
+        <h2 class="case-section-title reveal" id="context">Context</h2>
+        <p class="desc reveal">Before designing screens, I mapped who would use the system and how the access rules should work. This included personas, the login flow, permissions for each profile, the main navigation flow and agile user stories. They cover sign-up, requests, solutions, connections between researchers and public managers, specialists, innovation hubs and reports.</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="role">
+        <h2 class="case-section-title reveal" id="role">My role</h2>
+        <div class="spec-list reveal">
+          <div>Role: <span>UX Designer · research &amp; discovery</span></div>
+          <div>Scope: <span>Personas, permission flows and user stories</span></div>
+        </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="process">
+        <h2 class="case-section-title reveal" id="process">Process</h2>
+        <div class="process-strip reveal">
+          <div class="process-step">
+            <div class="step-num">01 — PERSONAS</div>
+            <h3>Who uses the system</h3>
+            <p>Mapped 5 profiles, with the goals and frustrations of each one.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">02 — PERMISSIONS</div>
+            <h3>Login flow</h3>
+            <p>Access rules for standard users and administrators.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">03 — NAVIGATION</div>
+            <h3>Menu structure</h3>
+            <p>Organized the features by access profile.</p>
+          </div>
+          <div class="process-step">
+            <div class="step-num">04 — USER STORIES</div>
+            <h3>Agile format</h3>
+            <p>Stories organized by area: requests, solutions, connections, specialists, hubs and reports.</p>
+          </div>
+        </div>
+        <h3 class="gallery-heading reveal">Discovery &amp; planning</h3>
+        <div class="gallery-grid gallery-grid--diagram">
+          <div class="diagram-card reveal" data-lightbox>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/01.jpg" alt="System personas with 5 profiles: Dr. Ana Paula (university researcher), Carlos Silva (city public manager), Marina Costa (startup owner), Prof. Roberto Mendes (hub coordinator) and Luciana Oliveira (system administrator). Each one has age, institution, goal, frustration and main features"></div>
+            <div class="gallery-caption">personas · goals &amp; frustrations by profile</div>
+          </div>
+          <div class="diagram-card reveal" data-lightbox>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/02.jpg" alt="Login flow and user profiles. It compares the sign-up and approval path of a standard user with the direct login of an administrator, and includes a table of permissions by feature"></div>
+            <div class="gallery-caption">login flow · permissions by profile</div>
+          </div>
+          <div class="diagram-card reveal" data-lightbox>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/03.jpg" alt="Main navigation flow after login, showing the full menu for standard users and for administrators"></div>
+            <div class="gallery-caption">navigation flow · menus by profile</div>
+          </div>
+          <div class="diagram-card reveal" data-lightbox>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/04.jpg" alt="Agile user stories organized by category: sign-up and login, requests, solutions, connections between researchers and public managers, specialists, innovation hubs and reports"></div>
+            <div class="gallery-caption">user stories · agile format, by category</div>
+          </div>
+        </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="solution">
+        <h2 class="case-section-title reveal" id="solution">Solution</h2>
+        <p class="screens-note reveal">The screens below are in Portuguese, the original language of the project.</p>
+        <p class="desc reveal">After the discovery phase above, the flow became an interface: a dashboard with a map of active requests, notifications, and management of users and partner professionals. The data below comes from a test environment. Even so, I blurred names, ID numbers (CPF), phone numbers and emails in the tables, to be safe.</p>
+        <h3 class="gallery-heading reveal">System · implemented dashboard</h3>
+        <div class="gallery-grid gallery-grid--browser">
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/05.png" alt="World map with active requests, a request status legend and a regional statistics panel"></div>
+            <div class="gallery-caption">map · overview of active requests</div>
+          </div>
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/06.png" alt="Map zoomed in on the state of Paraná, with request markers and totals by city"></div>
+            <div class="gallery-caption">map · details by state and city</div>
+          </div>
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/07.png" alt="Map of Paraná with one marker selected, showing the project name and city"></div>
+            <div class="gallery-caption">map · project details by location</div>
+          </div>
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/08.png" alt="Notification center with search, filter and a list of alerts with date, time and category"></div>
+            <div class="gallery-caption">notifications · alert center</div>
+          </div>
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/09.png" alt="User management screen with totals by profile and a table with type, organization, location and status; names and emails are blurred"></div>
+            <div class="gallery-caption">user management · profiles and permissions (sample data, sensitive columns blurred)</div>
+          </div>
+          <div class="mockup-browser reveal" data-lightbox>
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="shot"><img loading="lazy" decoding="async" src="/assets/projetos/conexao-pesquisa-setor-publico/10.png" alt="Professional management screen with partner totals and a table with type of contract, location and status; names, ID numbers and contacts are blurred"></div>
+            <div class="gallery-caption">professional management · partners and service providers (sample data, sensitive columns blurred)</div>
+          </div>
+        </div>
+        </section>
+
+        <section class="case-section" aria-labelledby="scope">
+        <h2 class="case-section-title reveal" id="scope">Project scope</h2>
+        <ul class="metric-grid reveal">
+          <li class="metric-card metric-card--scope">
+            <p class="metric-tags"><span>Scope</span></p>
+            <p class="metric-value">5</p>
+            <h3 class="metric-name">personas mapped</h3>
+            <p class="metric-detail">With the goals and frustrations of each profile</p>
+          </li>
+          <li class="metric-card metric-card--scope">
+            <p class="metric-tags"><span>Scope</span></p>
+            <p class="metric-value">21</p>
+            <h3 class="metric-name">user stories written</h3>
+            <p class="metric-detail">Organized in 7 areas of the system</p>
+          </li>
+        </ul>
+        </section>
+      </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Gabrieli Machado · UX/UI Designer</span>
+    <span>Dois Vizinhos, Brazil</span>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

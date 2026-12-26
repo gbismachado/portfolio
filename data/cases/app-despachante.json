@@ -1,0 +1,47 @@
+{
+  "slug": "app-despachante",
+  "category": "concept",
+  "cover": { "img": "app-despachante/02.png", "alt": { "pt": "Aplicativo para Despachante — consulta e histórico de veículos", "en": "App for vehicle registration agents — vehicle search and history" } },
+  "cardTitle": { "pt": "Aplicativo para Despachante", "en": "App for Vehicle Registration Agents" },
+  "pageTitle": { "pt": "Aplicativo para Despachante", "en": "App for Vehicle Registration Agents" },
+  "title": { "pt": "Aplicativo para Despachante — consulta e histórico de veículos", "en": "App for vehicle registration agents (\"despachantes\") — vehicle search and history" },
+  "description": {
+    "pt": "Case de UX/UI: app para despachantes e garagistas consultarem dados e histórico de veículos, do modelo de negócio às telas.",
+    "en": "UX/UI case study: an app for vehicle registration agents and car dealers to check vehicle data, from business model to screens."
+  },
+  "context": {
+    "text": {
+      "pt": "App para despachantes e garagistas consultarem dados e histórico de veículos automotores direto nas bases oficiais do Governo (SERPRO/Denatran), com certificado gerado em poucos segundos. Antes de desenhar as telas, estruturei o modelo de negócio inteiro: problema, solução, proposta de valor, segmento de clientes, canais, custos e fontes de receita.",
+      "en": "An app for vehicle registration agents and used car dealers. They can check vehicle data and history directly in official Brazilian government databases (SERPRO/Denatran), and get a certificate in a few seconds. Before designing the screens, I structured the full business model: problem, solution, value proposition, customer segments, channels, costs and revenue sources."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX/UI Designer", "en": "UX/UI Designer" },
+    "scope": { "pt": "Business Model Canvas e fluxo de telas do app", "en": "Business Model Canvas and app screen flow" },
+    "tools": { "pt": "Figma · Miro", "en": "Figma · Miro" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [
+    { "type": "canvas", "heading": { "pt": "Business Model Canvas", "en": "Business Model Canvas" }, "label": { "pt": "business model canvas · miro", "en": "business model canvas · miro" }, "img": "01.png", "alt": { "pt": "Business Model Canvas do app Aplicativo para Despachante, com problema, solução, proposta única de valor, segmento de clientes, canais, estrutura de custo e fontes de receita", "en": "Business Model Canvas for the vehicle registration agent app, with problem, solution, unique value proposition, customer segments, channels, cost structure and revenue sources" }, "hint": { "pt": "clique para ampliar", "en": "click to enlarge" } }
+  ],
+  "solution": [
+    { "type": "text", "text": { "pt": "A partir do canvas, o público-alvo (despachantes e garagistas) e a proposta de valor (histórico e certificado de veículos em poucos segundos) guiaram o desenho do fluxo abaixo: da splash à adição de crédito (cartão, Pix ou boleto) e à verificação de identidade por foto de documento.", "en": "The canvas defined the target users (vehicle registration agents and car dealers) and the value proposition (vehicle history and certificate in a few seconds). These two points guided the flow below: from the splash screen to adding credit (card, Pix instant payment or bank slip) and checking identity with a photo of a document." } },
+    { "type": "gallery", "frame": "phone", "aspect": "428/926", "heading": { "pt": "Fluxo do app", "en": "App flow" }, "items": [
+      { "img": "02.png", "alt": { "pt": "Tela de splash do app, com o logo de carro e lupa sobre fundo bordô", "en": "App splash screen, with a car and magnifying glass logo on a burgundy background" }, "caption": { "pt": "01 · splash", "en": "01 · splash" } },
+      { "img": "03.png", "alt": { "pt": "Tela de adicionar crédito via Pix, com código copia e cola", "en": "Screen to add credit with Pix, with a copy-and-paste code" }, "caption": { "pt": "02 · crédito · pix", "en": "02 · credit · pix" } },
+      { "img": "04.png", "alt": { "pt": "Formulário para cadastro de novo cartão de crédito", "en": "Form to add a new credit card" }, "caption": { "pt": "03 · novo cartão · formulário", "en": "03 · new card · form" } },
+      { "img": "05.png", "alt": { "pt": "Confirmação dos dados do cartão Mastercard antes de salvar", "en": "Confirmation of the Mastercard details before saving" }, "caption": { "pt": "04 · novo cartão · confirmação", "en": "04 · new card · confirmation" } },
+      { "img": "06.png", "alt": { "pt": "Tela de adicionar crédito com cartão salvo disponível para uso", "en": "Screen to add credit with a saved card ready to use" }, "caption": { "pt": "05 · crédito · cartão salvo", "en": "05 · credit · saved card" } },
+      { "img": "07.png", "alt": { "pt": "Instruções para fotografar a CNH para verificação de identidade", "en": "Instructions for taking a photo of the driver's license to check identity" }, "caption": { "pt": "06 · verificação · instruções", "en": "06 · verification · instructions" } },
+      { "img": "08.png", "alt": { "pt": "Captura da foto do documento pela câmera do celular", "en": "Taking the document photo with the phone camera" }, "caption": { "pt": "07 · verificação · câmera", "en": "07 · verification · camera" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "7", "name": { "pt": "telas apresentadas", "en": "screens shown" }, "detail": { "pt": "Da splash à verificação de identidade", "en": "From the splash screen to identity verification" } }
+  ],
+  "learnings": null
+}

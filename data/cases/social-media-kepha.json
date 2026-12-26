@@ -1,0 +1,54 @@
+{
+  "slug": "social-media-kepha",
+  "category": "social",
+  "cover": { "img": "social-media-kepha/01.jpg", "alt": { "pt": "Carrosséis de Instagram — Clube Kepha Bora Captar", "en": "Instagram carousels — Clube Kepha Bora Captar" } },
+  "cardTitle": { "pt": "Social Media — Clube Kepha Bora Captar", "en": "Social Media — Clube Kepha Bora Captar" },
+  "pageTitle": { "pt": "Social Media — Clube Kepha Bora Captar", "en": "Social Media — Clube Kepha Bora Captar" },
+  "title": { "pt": "Social Media — Clube Kepha Bora Captar", "en": "Social Media — Clube Kepha Bora Captar" },
+  "description": {
+    "pt": "Case de social media: 16 carrosséis de Instagram para uma comunidade que prepara startups para captação e editais.",
+    "en": "Social media case study: 16 Instagram carousels for a community that prepares startups for fundraising and grant calls."
+  },
+  "context": {
+    "text": {
+      "pt": "Série de carrosséis para Instagram criados para o Clube Kepha Bora Captar, comunidade que ajuda startups a se prepararem para captação de recursos e editais de inovação. Cada peça leva um problema real do público (falta de estrutura de projeto, dúvidas sobre editais, prazos, ODS, MVP) até uma solução clara, fechando sempre com a marca e uma chamada para ação.",
+      "en": "A series of Instagram carousels for Clube Kepha Bora Captar, a community that helps startups prepare for fundraising and innovation grant calls. Each carousel starts with a real problem of the audience (no project structure, questions about grant calls, deadlines, the UN Sustainable Development Goals or MVPs) and leads to a clear solution. It always ends with the brand and a call to action."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "Social Media Designer", "en": "Social Media Designer" },
+    "scope": { "pt": "16 carrosséis para Instagram", "en": "16 Instagram carousels" },
+    "tools": { "pt": "Figma", "en": "Figma" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [],
+  "solution": [
+    { "type": "carousels", "ext": "jpg", "sameImage": { "99": 86 }, "items": [
+      { "slides": 8, "title": { "pt": "A jornada de captação de recursos da sua startup começa aqui!", "en": "Your startup's fundraising journey starts here!" } },
+      { "slides": 7, "title": { "pt": "Radar de oportunidades", "en": "Opportunity radar" } },
+      { "slides": 8, "title": { "pt": "Sua startup está pronta para o Tecnova III Paraná?", "en": "Is your startup ready for Tecnova III Paraná?" } },
+      { "slides": 6, "title": { "pt": "A escrita do seu projeto é a chave para captar recursos!", "en": "Good project writing is the key to raising funds!" } },
+      { "slides": 6, "title": { "pt": "Você sabe o que é um plano de trabalho em editais de inovação?", "en": "Do you know what a work plan is in innovation grant calls?" } },
+      { "slides": 7, "title": { "pt": "Editais de incentivo à inovação!", "en": "Grant calls that support innovation!" } },
+      { "slides": 6, "title": { "pt": "Qual é o papel das aceleradoras no crescimento das startups?", "en": "How do accelerators help startups grow?" } },
+      { "slides": 5, "title": { "pt": "O que são as ODS", "en": "What are the Sustainable Development Goals (ODS)" } },
+      { "slides": 6, "title": { "pt": "Quando buscar recursos para sua startup?", "en": "When should you look for funding for your startup?" } },
+      { "slides": 7, "title": { "pt": "Você precisa ler isso... antes de submeter seu projeto em um edital", "en": "You need to read this... before you submit your project to a grant call" } },
+      { "slides": 6, "title": { "pt": "Desvendando o MVP", "en": "Understanding the MVP" } },
+      { "slides": 7, "title": { "pt": "A Uber quase não saiu do papel... e a sua startup?", "en": "Uber almost never got started... what about your startup?" } },
+      { "slides": 7, "title": { "pt": "Dicionário das Startups #1", "en": "Startup Dictionary #1" } },
+      { "slides": 6, "title": { "pt": "Dicionário das Startups #2", "en": "Startup Dictionary #2" } },
+      { "slides": 7, "title": { "pt": "Dicionário das Startups #3", "en": "Startup Dictionary #3" } },
+      { "slides": 8, "title": { "pt": "Benefícios do Clube Kepha!", "en": "Benefits of Clube Kepha!" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "16", "name": { "pt": "carrosséis criados", "en": "carousels created" }, "detail": { "pt": "Para o Instagram do Clube Kepha Bora Captar", "en": "For the Clube Kepha Bora Captar Instagram" } },
+    { "kind": "scope", "value": "107", "name": { "pt": "slides no total", "en": "slides in total" }, "detail": { "pt": "Somando os 16 carrosséis", "en": "Across the 16 carousels" } }
+  ],
+  "learnings": null
+}

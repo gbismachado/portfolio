@@ -1,0 +1,44 @@
+{
+  "slug": "app-de-treinos",
+  "category": "concept",
+  "cover": { "img": "app-de-treinos/01.png", "alt": { "pt": "App de treinos — fluxo completo", "en": "Workout app — full flow" } },
+  "cardTitle": { "pt": "App de treinos", "en": "Workout app" },
+  "pageTitle": { "pt": "App de treinos", "en": "Workout app" },
+  "title": { "pt": "App de treinos — fluxo completo, da home à assinatura", "en": "Workout app — full flow, from home to subscription" },
+  "description": {
+    "pt": "Case de UX/UI: fluxo mobile de um aplicativo de treinos, da tela inicial à assinatura do plano.",
+    "en": "UX/UI case study: the mobile flow of a workout app, from the home screen to the plan subscription."
+  },
+  "context": {
+    "text": {
+      "pt": "Mockup do fluxo de um aplicativo de treinos, cobrindo o percurso completo do usuário: da tela inicial e navegação por categorias, passando pela seleção de treino e pelo perfil do profissional, até a avaliação, a escolha do plano e a confirmação do pagamento.",
+      "en": "A mockup of a workout app that covers the full user journey. It starts with the home screen and categories, then goes to choosing a workout and viewing the trainer's profile. It ends with the review, the plan choice and the payment confirmation."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX/UI Designer", "en": "UX/UI Designer" },
+    "scope": { "pt": "Fluxo mobile, da descoberta à assinatura do plano", "en": "Mobile flow, from discovery to plan subscription" },
+    "tools": { "pt": "Figma", "en": "Figma" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [],
+  "solution": [
+    { "type": "gallery", "frame": "phone", "items": [
+      { "img": "01.png", "alt": { "pt": "Mockup em moldura de celular da tela de home do aplicativo", "en": "Phone mockup of the app's home screen" }, "caption": { "pt": "01 · home", "en": "01 · home" } },
+      { "img": "02.png", "alt": { "pt": "Mockup em moldura de celular da tela de categorias do aplicativo", "en": "Phone mockup of the app's categories screen" }, "caption": { "pt": "02 · categorias", "en": "02 · categories" } },
+      { "img": "03.png", "alt": { "pt": "Mockup em moldura de celular da tela de treino do aplicativo", "en": "Phone mockup of the app's workout screen" }, "caption": { "pt": "03 · treino", "en": "03 · workout" } },
+      { "img": "04.png", "alt": { "pt": "Mockup em moldura de celular da tela de profissional do aplicativo", "en": "Phone mockup of the app's trainer screen" }, "caption": { "pt": "04 · profissional", "en": "04 · trainer" } },
+      { "img": "05.png", "alt": { "pt": "Mockup em moldura de celular da tela de comentário do aplicativo", "en": "Phone mockup of the app's comment screen" }, "caption": { "pt": "05 · avaliações", "en": "05 · reviews" } },
+      { "img": "06.png", "alt": { "pt": "Mockup em moldura de celular da tela de assinar plano do aplicativo", "en": "Phone mockup of the app's plan subscription screen" }, "caption": { "pt": "06 · assinatura", "en": "06 · subscription" } },
+      { "img": "07.png", "alt": { "pt": "Mockup em moldura de celular da tela de pagamento do aplicativo", "en": "Phone mockup of the app's payment screen" }, "caption": { "pt": "07 · pagamento", "en": "07 · payment" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "7", "name": { "pt": "telas no fluxo", "en": "screens in the flow" }, "detail": { "pt": "Da home à confirmação do pagamento", "en": "From home to payment confirmation" } }
+  ],
+  "learnings": null
+}

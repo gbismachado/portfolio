@@ -1,0 +1,70 @@
+{
+  "slug": "gestao-demandas-documentos",
+  "category": "live",
+  "cover": { "img": "gestao-demandas-documentos/01.png", "alt": { "pt": "Painel de Gestão de Demandas & Documentos", "en": "Requests & Documents Management Dashboard" } },
+  "cardTitle": { "pt": "Painel de Gestão de Demandas & Documentos", "en": "Requests & Documents Management Dashboard" },
+  "pageTitle": { "pt": "Painel de Gestão de Demandas & Documentos", "en": "Requests & Documents Management Dashboard" },
+  "title": { "pt": "Painel de Gestão de Demandas & Documentos", "en": "Requests & Documents Management Dashboard" },
+  "description": {
+    "pt": "Case de UX/UI: gestão de demandas para instituições, com documentos de licitação, cotação de compras e apoio de IA.",
+    "en": "UX/UI case study: request management for institutions, with procurement documents, purchase price quotations and AI support."
+  },
+  "context": {
+    "text": {
+      "pt": "Sistema de gestão de demandas para instituições, com geração de documentos e cotações de compra. Os dashboards centralizam indicadores de uso, ranking de atividade da equipe e insights automáticos gerados a partir do processo interno.",
+      "en": "A request management system for institutions. It also creates documents and purchase price quotations. The dashboards bring together usage indicators, a team activity ranking and automatic insights based on the internal process."
+    },
+    "problem": null,
+    "note": null
+  },
+  "role": {
+    "role": { "pt": "UX/UI Designer", "en": "UX/UI Designer" },
+    "scope": { "pt": "Dashboards, indicadores e fluxo de geração de documentos", "en": "Dashboards, indicators and document creation flow" },
+    "tools": { "pt": "Figma", "en": "Figma" },
+    "team": null,
+    "duration": null
+  },
+  "baseline": null,
+  "process": [
+    { "type": "steps", "items": [
+      { "label": { "pt": "01 — DADOS", "en": "01 — DATA" }, "title": { "pt": "Indicadores-chave", "en": "Key indicators" }, "text": { "pt": "Definição de quais métricas de instituições, usuários e demandas importavam para a visão geral.", "en": "Defined which metrics about institutions, users and requests mattered for the overview." } },
+      { "label": { "pt": "02 — DASHBOARDS", "en": "02 — DASHBOARDS" }, "title": { "pt": "Visualização & insights", "en": "Visualization & insights" }, "text": { "pt": "Estruturação dos gráficos de distribuição e do painel de insights automáticos do sistema.", "en": "Structured the distribution charts and the panel with automatic system insights." } },
+      { "label": { "pt": "03 — ENGAJAMENTO", "en": "03 — ENGAGEMENT" }, "title": { "pt": "Ranking & atividades", "en": "Ranking & activity" }, "text": { "pt": "Painel de usuários mais ativos e feed de atividades recentes da equipe.", "en": "Panel with the most active users and a feed of recent team activity." } },
+      { "label": { "pt": "04 — COTAÇÃO", "en": "04 — QUOTATION" }, "title": { "pt": "Busca automática de preços", "en": "Automatic price search" }, "text": { "pt": "Fluxo assistido para gerar cotações de compra, com consulta a múltiplas bases e aplicação de regras legais.", "en": "Guided flow to create purchase price quotations. It searches several databases and applies legal rules." } }
+    ] },
+    { "type": "heading", "text": { "pt": "Arquitetura do fluxo — da demanda ao contrato", "en": "Flow architecture — from request to contract" } },
+    { "type": "text", "text": { "pt": "Continuação do mesmo case acima, agora sob outra camada: em vez das telas, o raciocínio que estrutura o sistema por trás delas. Desenhei o fluxo completo de elaboração de documentos de licitação — da abertura da demanda até a minuta contratual — integrando bases de preços oficiais e apoio de IA em cada etapa.", "en": "This part looks at another layer of the same case: not the screens, but the logic behind them. I designed the full flow for preparing public procurement documents, from opening a request to the draft contract. It connects official price databases and AI support in every step." } },
+    { "type": "specs", "role": { "pt": "UX/UI Designer", "en": "UX/UI Designer" }, "scope": { "pt": "Arquitetura de informação, fluxo de processo e regras de negócio", "en": "Information Architecture, process flow and business rules" }, "tools": { "pt": "Figma", "en": "Figma" } },
+    { "type": "steps", "items": [
+      { "label": { "pt": "01 — DEMANDA", "en": "01 — REQUEST" }, "title": { "pt": "Abertura do processo", "en": "Starting the process" }, "text": { "pt": "Criação de uma nova demanda ou seleção de uma existente para iniciar o fluxo.", "en": "Create a new request or choose an existing one to start the flow." } },
+      { "label": { "pt": "02 — DFD", "en": "02 — DFD" }, "title": { "pt": "Formalização da demanda", "en": "Demand Formalization Document (DFD)" }, "text": { "pt": "Definição da necessidade e dos requisitos iniciais, seguindo o rito da Lei 14.133/2021.", "en": "Define the need and the first requirements, following Brazil's Public Procurement Law (Law 14.133/2021)." } },
+      { "label": { "pt": "03 — ETP", "en": "03 — ETP" }, "title": { "pt": "Estudo técnico preliminar", "en": "Preliminary Technical Study (ETP)" }, "text": { "pt": "IA auxilia na elaboração do estudo técnico com base na demanda registrada.", "en": "AI helps write the technical study, based on the registered request." } },
+      { "label": { "pt": "04 — COTAÇÃO", "en": "04 — QUOTATION" }, "title": { "pt": "Pesquisa de preços", "en": "Price research" }, "text": { "pt": "Busca automática e manual de preços em múltiplas fontes oficiais e de mercado.", "en": "Automatic and manual price search in several official and market sources." } },
+      { "label": { "pt": "05 — TR", "en": "05 — TR" }, "title": { "pt": "Termo de referência", "en": "Terms of Reference (TR)" }, "text": { "pt": "Geração do termo com base no estudo técnico e na cotação consolidada.", "en": "Created from the technical study and the final quotation." } },
+      { "label": { "pt": "06 — MINUTA", "en": "06 — DRAFT" }, "title": { "pt": "Minuta contratual", "en": "Draft contract" }, "text": { "pt": "Geração da minuta com base no termo de referência e nas regras aplicáveis.", "en": "Created from the Terms of Reference and the rules that apply." } }
+    ] },
+    { "type": "note", "label": { "pt": "apoio de IA · transversal", "en": "AI support · in every step" }, "text": { "pt": "Em vez de uma etapa isolada, a IA foi desenhada como uma camada de apoio presente em todo o fluxo: sugere textos, responde dúvidas, melhora redações e verifica conformidade em cada uma das seis etapas.", "en": "AI is not a separate step. I designed it as a support layer across the whole flow: it suggests text, answers questions, improves writing and checks compliance in each of the six steps." } },
+    { "type": "columns", "items": [
+      { "title": { "pt": "Fontes de dados", "en": "Data sources" }, "list": [ { "pt": "Contratações públicas (base oficial)", "en": "Public contracts (official database)" }, { "pt": "Painel de preços governamental", "en": "Government price panel" }, { "pt": "Bancos de preços setoriais", "en": "Industry price databases" }, { "pt": "Cotação direta com fornecedores", "en": "Direct quotations from suppliers" } ] },
+      { "title": { "pt": "Processamento & regras", "en": "Processing & rules" }, "list": [ { "pt": "Coleta automática e atualizada", "en": "Automatic, up-to-date collection" }, { "pt": "Normalização, deduplicação e validação", "en": "Normalization, deduplication and validation" }, { "pt": "Análise estatística e critérios de aceitabilidade", "en": "Statistical analysis and acceptance criteria" }, { "pt": "Aplicação das regras da legislação vigente", "en": "Rules from current law applied" } ] },
+      { "title": { "pt": "Saídas & documentos", "en": "Outputs & documents" }, "list": [ { "pt": "Estudo técnico preliminar", "en": "Preliminary Technical Study" }, { "pt": "Relatório de cotação", "en": "Quotation report" }, { "pt": "Termo de referência", "en": "Terms of Reference" }, { "pt": "Minuta contratual e pareceres", "en": "Draft contract and legal opinions" } ] },
+      { "title": { "pt": "Gestão & controle", "en": "Management & control" }, "list": [ { "pt": "Perfis e permissões de acesso", "en": "Access profiles and permissions" }, { "pt": "Histórico e versionamento", "en": "History and versioning" }, { "pt": "Auditoria e rastreabilidade", "en": "Audit and traceability" }, { "pt": "Relatórios de uso e produtividade", "en": "Usage and productivity reports" } ] }
+    ] }
+  ],
+  "solution": [
+    { "type": "gallery", "frame": "browser", "layout": "pair", "items": [
+      { "img": "01.png", "alt": { "pt": "Painel de visão geral com indicadores de instituições ativas, usuários ativos, demandas criadas e documentos gerados, gráfico de distribuição de demandas e insights automáticos do sistema", "en": "Overview dashboard with indicators for active institutions, active users, requests created and documents generated, a request distribution chart and automatic system insights" }, "caption": { "pt": "visão geral · indicadores & insights", "en": "overview · indicators & insights" } },
+      { "img": "02.png", "alt": { "pt": "Painel de usuários mais ativos em formato de ranking e feed de atividades recentes da equipe", "en": "Panel with a ranking of the most active users and a feed of recent team activity" }, "caption": { "pt": "usuários · ranking & atividades", "en": "users · ranking & activity" } }
+    ] },
+    { "type": "demo", "img": "03.gif", "label": { "pt": "demo em gif", "en": "gif demo" }, "caption": { "pt": "navegação entre painéis · loop", "en": "moving between dashboards · loop" }, "alt": { "pt": "Demonstração animada da navegação entre os painéis do sistema de gestão de demandas", "en": "Animated demo of moving between the dashboards of the request management system" } },
+    { "type": "side", "item": { "img": "04.jpg", "alt": { "pt": "Modal de progresso do processamento automático da cotação de compras, com etapas: preparação dos parâmetros, consulta às bases de dados, aplicação de filtros legais e análise e consolidação", "en": "Progress window for the automatic purchase price quotation, with these steps: preparing parameters, searching databases, applying legal filters, and analysis and final results" }, "caption": { "pt": "cotação · etapas do processamento", "en": "quotation · processing steps" } }, "text": { "pt": "A geração de cotação de compras é automatizada: o sistema consulta múltiplas bases de dados e aplica regras legais aos resultados, seguindo o rito de pesquisa de preços previsto na Lei 14.133/2021 (Lei de Licitações) — da preparação dos parâmetros até a consolidação final.", "en": "The purchase price quotation is automatic. The system searches several databases and applies legal rules to the results. It follows the price research process in Brazil's Public Procurement Law (Law 14.133/2021), from preparing the parameters to the final results." } },
+    { "type": "gallery", "frame": "browser", "layout": "solo", "items": [
+      { "img": "05.jpg", "alt": { "pt": "Interface de assistente conversacional para upload de arquivo com lista de itens, exibindo ao lado um painel de resultados da pesquisa com preços encontrados, fonte, valor, unidade de medida e data, organizados por item", "en": "Chat assistant where the user uploads a file with a list of items. Next to it, a results panel shows the prices found, with source, value, unit and date for each item" }, "caption": { "pt": "cotação · assistente de busca + resultados comparativos por item", "en": "quotation · search assistant + results compared by item" } }
+    ] }
+  ],
+  "metrics": [
+    { "kind": "scope", "value": "6", "name": { "pt": "etapas no fluxo", "en": "steps in the flow" }, "detail": { "pt": "Da abertura da demanda à minuta contratual", "en": "From opening a request to the draft contract" } },
+    { "kind": "scope", "value": "4", "name": { "pt": "tipos de fonte de preços", "en": "types of price source" }, "detail": { "pt": "Base oficial, painel governamental, bancos setoriais e fornecedores", "en": "Official database, government panel, industry databases and suppliers" } }
+  ],
+  "learnings": null
+}
